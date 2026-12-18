@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="376" viewBox="0 0 1280 376" role="img" aria-labelledby="title desc">
+  <title id="title">Health Sync</title>
+  <desc id="desc">Apple Health to Google Drive. One daily summary and one raw JSON file per day.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0H24M0 0V24" fill="none" stroke="#c8bca8" stroke-width="1" opacity=".65"/>
+    </pattern>
+    <pattern id="marks" width="80" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 0v23M10 0v6M20 0v10M30 0v6M40 0v16M50 0v6M60 0v10M70 0v6M80 0v23" fill="none" stroke="#554f44" stroke-width="1.6"/>
+    </pattern>
+    <path id="leaf" d="M0 9Q0 0 9 0H273Q282 0 282 9V193Q282 202 273 202H9Q0 202 0 193Z"/>
+    <g id="heart" fill="#9b3e2b">
+      <path d="M22 28C18 25 5 17 5 9.6A9.2 9.2 0 0 1 22 5 9.2 9.2 0 0 1 39 9.6C39 17 26 25 22 28Z"/>
+      <path d="M5 25V34Q5 37 8 37H36Q39 37 39 34V25M22 26V37" stroke="#9b3e2b" stroke-width="3.8" stroke-linecap="round" fill="none"/>
+    </g>
+  </defs>
+  <rect width="1280" height="376" rx="16" fill="#f6f2e8"/>
+  <path d="M68 307H1212" fill="none" stroke="#a69f90" stroke-width="1.1"/>
+  <g transform="translate(68 307)">
+    <rect width="1144" height="24" fill="url(#marks)"/>
+    <circle cx="560" cy="0" r="5" fill="#9b3e2b"/>
+  </g>
+  <use xlink:href="#heart" x="65" y="59"/>
+  <g font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="17" fill="#534c40" letter-spacing="2">
+    <text x="129" y="86">APPLE HEALTH</text>
+    <path d="M285 80H334M326 74l8 6-8 6" stroke="#9b3e2b" stroke-width="2" fill="none"/>
+    <text x="354" y="86">GOOGLE DRIVE</text>
+  </g>
+  <text x="63" y="204" font-family="Georgia, 'Times New Roman', serif" font-size="112" fill="#282922" letter-spacing="-5">Health <tspan fill="#963e2a" font-style="italic">Sync</tspan></text>
+  <text x="70" y="261" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="28" fill="#524f46">Your health history, one day at a time.</text>
+  <g transform="translate(916 42) rotate(5)" stroke-width="1.8">
+    <use xlink:href="#leaf" fill="#e9e1d3" stroke="#777064"/>
+    <g font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#544e44">
+      <text x="76" y="32" letter-spacing="2">RAW</text><text x="260" y="32" text-anchor="end">.json</text>
+    </g>
+    <path d="M20 47H260" stroke="#a69f90"/>
+    <path d="M43 65h69M60 80h113M74 95h156M74 110h127M74 125h163M60 140h94M43 155h146M43 170h60" stroke="#a69f90" stroke-width="5" opacity=".8"/>
+    <path d="M24 65h10M43 80h9M59 95h8M59 110h8M59 125h8M43 140h9M24 155h10M24 170h10" stroke="#a9543c" stroke-width="5"/>
+  </g>
+  <g transform="translate(686 93) rotate(-5)" stroke-width="1.8">
+    <use xlink:href="#leaf" fill="#fffcf4" stroke="#514b40"/>
+    <g font-family="ui-monospace, Menlo, monospace" font-size="16">
+      <text x="20" y="32" letter-spacing="2" fill="#983f2a">DAILY</text><text x="260" y="32" text-anchor="end" fill="#544e44">.json</text>
+    </g>
+    <path d="M20 47H260" stroke="#a69f90"/>
+    <rect x="20" y="62" width="242" height="100" fill="url(#grid)"/>
+    <path d="M20 121H62L74 106L84 121L102 121L119 150L139 68L155 132L170 110L180 121H206Q218 121 228 111Q239 101 260 101" fill="none" stroke="#a4452e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+    <circle cx="260" cy="101" r="4.7" fill="#a4452e"/>
+    <path d="M20 179h112M145 179h42M213 179h48" stroke="#bcb3a2" stroke-width="4"/>
+  </g>
+</svg>

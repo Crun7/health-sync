@@ -1,0 +1,7 @@
+// Copy to Config/local.xcconfig. Use plain literal values, without quotes.
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
+HEALTH_BUNDLE_ID = org.example.HealthSync
+HEALTH_PROFILE = Your Health Sync Development Profile
+GOOGLE_CLIENT_ID = YOUR_PREFIX.apps.googleusercontent.com
+GOOGLE_REVERSED_CLIENT_ID = com.googleusercontent.apps.YOUR_PREFIX
+DRIVE_OWNER_HASH = SHA256_OF_LOWERCASE_GOOGLE_EMAIL

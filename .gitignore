@@ -1,0 +1,44 @@
+# XcodeGen, build output and local developer tools
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+/build/
+/DerivedData/
+.build/
+.swiftpm/
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+*.ipa
+*.xcarchive/
+*.xcresult/
+
+# Local configuration, certificates and OAuth credentials
+Config/*
+!Config/Base.xcconfig
+!Config/Package.resolved
+!Config/local.xcconfig.example
+!Config/device.env.example
+.env
+.env.*
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.pem
+*.key
+*.cer
+GoogleService-Info.plist
+client_secret*
+*.apps.googleusercontent.com.plist
+*.bundle
+
+# Personal exports, device state and private development notes
+HealthExport/
+sync-state.json*
+healthsync-status.json
+*.xcappdata/
+/docs/PROGRESS.md
+/docs/plans/
+/docs/specs/

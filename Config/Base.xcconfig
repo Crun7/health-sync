@@ -1,0 +1,4 @@
+// Simulator tests need neither a development team nor live OAuth credentials.
+HEALTH_BUNDLE_ID = org.example.HealthSync
+GOOGLE_REVERSED_CLIENT_ID = org.example.HealthSync.oauth
+#include? "local.xcconfig"
